@@ -40,7 +40,7 @@ Screenshots showing the available languages. The images are presented together t
 
 Babel displays words and phrases using the writing system of the selected language, including Khmer script.
 
-![Babel Multilingual Alphabet Support](Multilingual.PNG)
+![Babel Multilingual Alphabet Support](Multilingual.png)
 
 ### Plan Selection
 
