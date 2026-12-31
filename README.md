@@ -12,6 +12,12 @@ The primary Babel application window.
 
 ![Babel Main Window](Main.png)
 
+### Multilingual Alphabet Support
+
+Babel displays words and phrases using the writing system of the selected language, including Khmer script.
+
+![Babel Multilingual Alphabet Support](Multilingual.png)
+
 ### Free Speech
 
 The free-text speech interface.
@@ -35,12 +41,6 @@ Screenshots showing the available languages. The images are presented together t
 ![Language Selection 6](Language-Selection-6.png)
 
 ![Language Selection 7](Language-Selection-7.png)
-
-### Multilingual Alphabet Support
-
-Babel displays words and phrases using the writing system of the selected language, including Khmer script.
-
-![Babel Multilingual Alphabet Support](Multilingual.png)
 
 ### Plan Selection
 
