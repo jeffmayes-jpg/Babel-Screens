@@ -36,6 +36,12 @@ Screenshots showing the available languages. The images are presented together t
 
 ![Language Selection 7](Language-Selection-7.png)
 
+### Multilingual Alphabet Support
+
+Babel displays words and phrases using the writing system of the selected language, including Khmer script.
+
+![Babel Multilingual Alphabet Support](Multilingual.PNG)
+
 ### Plan Selection
 
 Screenshots showing the available speech plans.
