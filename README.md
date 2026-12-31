@@ -25,8 +25,3 @@ Babel supports selecting individual words **or complete phrases** for speech. Th
 
 Multiple screenshots are used where necessary to show the complete interface or available options.
 
-## Related Project
-
-See the Babel application repository for downloads, releases, and additional project information.
-
-[Add Babel repository link here]
